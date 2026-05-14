@@ -1,4 +1,4 @@
-# 🏛️ Lakehouse Seguros — Arquitetura Medalhão no Databricks
+#  Lakehouse Seguros — Arquitetura Medalhão no Databricks
 
 [![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)](https://databricks.com)
 [![Delta Lake](https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge&logo=delta&logoColor=white)](https://delta.io)
@@ -9,7 +9,7 @@
 
 ---
 
-## 📋 Sumário
+##  Sumário
 
 - [Visão Geral](#visão-geral)
 - [Arquitetura](#arquitetura)
@@ -23,7 +23,7 @@
 
 ---
 
-## 🎯 Visão Geral
+##  Visão Geral
 
 Este projeto implementa um **pipeline de dados completo** para uma seguradora de automóveis, seguindo a **Arquitetura Medalhão** no Databricks (experiência PaaS):
 
@@ -46,7 +46,7 @@ O banco de dados representa o domínio de uma seguradora com as seguintes entida
 
 ---
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
@@ -70,7 +70,7 @@ O banco de dados representa o domínio de uma seguradora com as seguintes entida
 
 ---
 
-## 🗄️ Modelo de Dados
+##  Modelo de Dados
 
 ### Tabelas da fonte (Landing/Bronze/Silver)
 
@@ -104,7 +104,7 @@ DIM_CARRO │ DIM_APOLICE              DIM_LOCALIDADE DIM_CLIENTE
 
 ---
 
-## 📁 Estrutura do Repositório
+##  Estrutura do Repositório
 
 ```
 lakehouse-seguros/
@@ -141,7 +141,7 @@ lakehouse-seguros/
 
 ---
 
-## 📓 Notebooks
+##  Notebooks
 
 | # | Notebook                      | Descrição                                              |
 |---|-------------------------------|--------------------------------------------------------|
@@ -153,7 +153,7 @@ lakehouse-seguros/
 
 ---
 
-## 🚀 Como Executar
+##  Como Executar
 
 ### Pré-requisitos
 
@@ -199,7 +199,7 @@ Veja a seção [Configuração do Job](#configuração-do-job) abaixo.
 
 ---
 
-## ⚙️ Configuração do Job
+##  Configuração do Job
 
 ### Criando o Job no Databricks
 
@@ -248,7 +248,7 @@ Veja a seção [Configuração do Job](#configuração-do-job) abaixo.
 
 ---
 
-## ✅ Data Quality (Silver)
+##  Data Quality (Silver)
 
 As seguintes regras são aplicadas na camada Silver:
 
@@ -265,7 +265,7 @@ As seguintes regras são aplicadas na camada Silver:
 
 ---
 
-## 📊 Modelo Dimensional (Gold)
+##  Modelo Dimensional (Gold)
 
 ### Dimensões
 
@@ -285,9 +285,11 @@ As seguintes regras são aplicadas na camada Silver:
 
 ---
 
-## 👥 Contribuidores
+##  Contribuidores
 
-- Desenvolvido como trabalho acadêmico de Engenharia de Dados
+- Nathan Frassetto
+- Ryan Candeu
+- Rafael Pagnan
 
 ---
 
